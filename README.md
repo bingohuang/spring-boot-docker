@@ -1,3 +1,5 @@
+
+
 ## 第 5 章 Docker + Spring Boot: 快速搭建和部署Java Web应用
 
 **0、你需要：**
@@ -26,14 +28,14 @@
 ├── pom.xml
 └── src
     ├── main
-    │   ├── docker
-    │   │   ├── Dockerfile
-    │   │   └── gs-spring-boot-docker-0.1.0.jar
-    │   ├── java
-    │   │   └── hello
-    │   │       └── Application.java
-    │   └── resources
-    │       └── application.yml
+    │   ├── docker
+    │   │   ├── Dockerfile
+    │   │   └── gs-spring-boot-docker-0.1.0.jar
+    │   ├── java
+    │   │   └── hello
+    │   │       └── Application.java
+    │   └── resources
+    │       └── application.yml
     └── test
         └── java
             └── hello
@@ -52,6 +54,7 @@
 
 * 命令行下访问：curl http://127.0.0.1:8080/
 * 浏览器中访问：http://127.0.0.1:8080/
+* 预期返回：`Hello Docker World`
 
 ---
 
